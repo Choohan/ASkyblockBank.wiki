@@ -14,8 +14,8 @@ Bank.admins - Access to /sbbank admin *
 * **/sbbank admin reset** - Reset online player's bank
 
 ## Required
-**- ASkyBlock**
-**- Vault**
+* **- ASkyBlock**
+* **- Vault**
 
 ## OpenSource
 - https://github.com/Choohan/ASkyblockBank
