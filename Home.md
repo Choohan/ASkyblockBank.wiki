@@ -5,13 +5,13 @@ Askyblock Bank ("SBBank") is a plugin that lets players to keep theirs moneys in
 Bank.admins - Access to /sbbank admin *
 
 ## Command
-**- /sbbank help** - command list
-**- /sbbank withdraw** - withdraw money from island
-**- /sbbank deposit** - deposit money to island
-**- /sbbank balance** - check the island's balance
-**- /sbbank admin add** - Add money to online player's island
-**- /sbbank admin take** - Take money from online player's island
-**- /sbbank admin reset** - Reset online player's bank
+* **/sbbank help** - command list
+* **/sbbank withdraw** - withdraw money from island
+* **/sbbank deposit** - deposit money to island
+* **/sbbank balance** - check the island's balance
+* **/sbbank admin add** - Add money to online player's island
+* **/sbbank admin take** - Take money from online player's island
+* **/sbbank admin reset** - Reset online player's bank
 
 ## Required
 **- ASkyBlock**
