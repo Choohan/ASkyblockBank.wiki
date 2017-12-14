@@ -1,7 +1,3 @@
-# ASkyblockBank
-Share in game balance with your island member!
-
-
 ## Description
 Askyblock Bank ("SBBank") is a plugin that lets players to keep theirs moneys into the Island, and the Island's member has the permission to withdraw & deposit. Keep the money into the island as a Foundation for player's island to getting bigger and nicer! It brings convenience for players!
 
