@@ -1,1 +1,1 @@
-Comming soon
+## **[Modifying Member](https://github.com/Choohan/ASkyblockBank/wiki/Modifying-Member)**
