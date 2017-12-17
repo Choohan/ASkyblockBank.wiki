@@ -1,1 +1,1 @@
-## **[Modifying Member](https://github.com/Choohan/ASkyblockBank/wiki/API_Modifying-Member)**
+## **[Modifying Member](https://github.com/Choohan/ASkyblockBank/wiki/API_Modifying-Balance)**
